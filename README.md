@@ -1,1 +1,1 @@
-# dashclone
+# dashclone - cloning dashcontrol app
